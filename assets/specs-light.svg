@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="688" viewBox="0 0 1200 688" role="img" aria-label="Teknik özellikler">
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Inter, Roboto, Arial, sans-serif;}</style>
+<text x="4" y="78" font-size="56" font-weight="700" fill="#1d1d1f" text-anchor="start" letter-spacing="-1.23">Teknik özellikler.</text>
+<line x1="4" y1="136" x2="1196" y2="136" stroke="#d2d2d7" stroke-width="1"/>
+<text x="4" y="188" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Diller</text>
+<text x="400" y="188" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Swift, TypeScript, JavaScript, C#</text>
+<text x="400" y="224" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Python, C, C++, Kotlin</text>
+<line x1="4" y1="260" x2="1196" y2="260" stroke="#d2d2d7" stroke-width="1"/>
+<text x="4" y="312" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Arayüz</text>
+<text x="400" y="312" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">SwiftUI, React, Tailwind CSS, Blazor</text>
+<line x1="4" y1="348" x2="1196" y2="348" stroke="#d2d2d7" stroke-width="1"/>
+<text x="4" y="400" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Arka uç ve veri</text>
+<text x="400" y="400" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Firebase, Node.js</text>
+<text x="400" y="436" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">.NET, Entity Framework, MS SQL</text>
+<line x1="4" y1="472" x2="1196" y2="472" stroke="#d2d2d7" stroke-width="1"/>
+<text x="4" y="524" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Mimari</text>
+<text x="400" y="524" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Onion Architecture, REST API</text>
+<line x1="4" y1="560" x2="1196" y2="560" stroke="#d2d2d7" stroke-width="1"/>
+<text x="4" y="612" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Araçlar</text>
+<text x="400" y="612" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Xcode, Git, Vite, Docker</text>
+<text x="400" y="648" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Linux, Arduino</text>
+<line x1="4" y1="684" x2="1196" y2="684" stroke="#d2d2d7" stroke-width="1"/>
+</svg>

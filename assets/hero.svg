@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. iPhone için uygulamalar geliştiriyorum.">
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Inter, Roboto, Arial, sans-serif;}.name{animation:reveal 1.7s cubic-bezier(.2,.8,.2,1) both}.sub{animation:fade 1.4s ease .7s both}.sheen{animation:sweep 2.4s cubic-bezier(.45,0,.2,1) 1.3s both}@keyframes reveal{from{opacity:0;filter:blur(22px);transform:translateY(16px)}to{opacity:1;filter:blur(0);transform:none}}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}@keyframes sweep{from{transform:translateX(0)}to{transform:translateX(1900px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs>
+  <radialGradient id="stage" cx="50%" cy="0%" r="70%">
+    <stop offset="0" stop-color="#ffffff" stop-opacity=".09"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="titanium" x1="0" y1="226" x2="0" y2="326" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset=".55" stop-color="#e3e3e8"/>
+    <stop offset="1" stop-color="#8e8e93"/>
+  </linearGradient>
+  <linearGradient id="band" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".95"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="nameClip"><text x="600" y="316" font-size="120" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-2.64">Hüseyin Yaşar.</text></clipPath>
+</defs>
+<rect width="1200" height="540" rx="28" fill="#000"/>
+<rect width="1200" height="540" rx="28" fill="url(#stage)"/>
+<g class="sub"><text x="600" y="172" font-size="26" font-weight="500" fill="#86868b" text-anchor="middle" letter-spacing="-0.26">Bilgisayar Mühendisi, iOS Developer</text></g>
+<g class="name">
+  <text x="600" y="316" font-size="120" font-weight="700" fill="url(#titanium)" text-anchor="middle" letter-spacing="-2.64">Hüseyin Yaşar.</text>
+  <g clip-path="url(#nameClip)"><g transform="skewX(-18)"><rect class="sheen" x="-320" y="176" width="240" height="180" fill="url(#band)" opacity=".6"/></g></g>
+</g>
+<g class="sub">
+  <text x="600" y="410" font-size="32" font-weight="500" fill="#a1a1a6" text-anchor="middle" letter-spacing="-0.32">iPhone için uygulamalar geliştiriyorum.</text>
+</g>
+</svg>

@@ -1,31 +1,25 @@
 <p align="center">
-<a href="https://github.com/huseyinyasarr" target="blank"><img align="center" src="https://www.emojiall.com/images/240/microsoft-teams/1f44b.png" alt="Merhaba!"/></a>
+  <img src="assets/hero.svg" width="100%" alt="Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. iPhone için uygulamalar geliştiriyorum.">
 </p>
 
-
-<h1 align="center">Merhaba, ben Hüseyin Yaşar</h1>
-<h3 align="center">Bilgisayar Mühendisliği Öğrencisi</h3>
-
-
-
-
-<h3 align="left">İletişim:</h3>
-
-<p align="left"> <a href="https://mail.google.com/mail/?view=cm&fs=1&to=h.yasar.tr@gmail.com&body=Merhaba," target="blank"><img align="center" src="https://mailmeteor.com/logos/assets/PNG/Gmail_Logo_512px.png" alt="hüseyin-yasar" height="27" width="36" /></a> <a href="https://linkedin.com/in/hüseyin-yasar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hüseyin-yasar" height="30" width="40" /></a>
-
-
+<p align="center">
+  <a href="mailto:h.yasar.tr@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-mail-dark.svg"><img src="assets/cta-mail-light.svg" height="46" alt="E-posta gönderin"></picture></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/h%C3%BCseyin-yasar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-linkedin-dark.svg"><img src="assets/cta-linkedin-light.svg" height="46" alt="LinkedIn"></picture></a>
 </p>
 
-<img src="https://media1.tenor.com/m/pdwuu1tPEH4AAAAC/wave-smile.gif" alt="Image" style="width: 90px; height: auto;">
+<br>
 
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://velonapps.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/velon-banner-dark.svg"><img src="assets/velon-banner-light.svg" width="100%" alt="VelonApps. Küçük fikirler, App Store&#39;da. İki kişilik ekibimizle iPhone için uygulamalar tasarlıyor ve yayınlıyoruz."></picture></a>
+</p>
 
+<p align="center">
+  <a href="https://apps.apple.com/developer/huseyin-yasar/id6788927405"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-appstore-dark.svg"><img src="assets/cta-appstore-light.svg" height="46" alt="App Store"></picture></a>
+  &nbsp;
+  <a href="https://velonapps.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cta-web-dark.svg"><img src="assets/cta-web-light.svg" height="46" alt="velonapps.com"></picture></a>
+</p>
 
+<br>
 
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=huseyinyasarr&theme=transparent&hide_border=true&locale=tr)](https://git.io/streak-stats)
-
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=huseyinyasarr&locale=tr&show_icons=true&hide_border=true&bg_color=00005000)
-
-
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg"><img src="assets/specs-light.svg" width="100%" alt="Teknik özellikler. Diller: Swift, TypeScript, JavaScript, C#, Python, C, C++, Kotlin. Arayüz: SwiftUI, React, Tailwind CSS, Blazor. Arka uç ve veri: Firebase, Node.js, .NET, Entity Framework, MS SQL. Mimari: Onion Architecture, REST API. Araçlar: Xcode, Git, Vite, Docker, Linux, Arduino."></picture>
