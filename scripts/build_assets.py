@@ -110,8 +110,24 @@ def ctas():
         for slug, label, primary in BUTTONS:
             bg = c["c1"] if primary else SECONDARY[mode]
             fg = "#ffffff" if primary else c["text"]
+            shine, css = "", ""
+            if slug == "appstore":
+                # Ana butonun üzerinden geçen ışık: 1,8 sn sonra başlar, 3 kez geçer ve durur.
+                css = ("#shine{animation:shine 6s cubic-bezier(.45,0,.2,1) 1.8s 3 both}"
+                       "@keyframes shine{0%{transform:translateX(0)}25%,100%{transform:translateX(400px)}}"
+                       + REDUCED)
+                shine = f"""<defs>
+  <clipPath id="pill"><rect width="{w}" height="{h}" rx="{h / 2}"/></clipPath>
+  <linearGradient id="glint" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#pill)"><g transform="skewX(-20)"><rect id="shine" x="-110" y="0" width="80" height="{h}" fill="url(#glint)"/></g></g>"""
             write(f"cta-{slug}-{mode}.svg", svg(w, h, f"""<rect width="{w}" height="{h}" rx="{h / 2}" fill="{bg}"/>
-{t(w / 2, 35, label, 20, fg, 500, "middle")}""", label=label))
+{shine}
+{t(w / 2, 35, label, 20, fg, 500, "middle")}""", css, label=label))
 
 
 # ---------------------------------------------------------------- VelonApps
