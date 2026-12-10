@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="240" height="56" viewBox="0 0 240 56" role="img" aria-label="E-posta gönderin">
-<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Inter, Roboto, Arial, sans-serif;}</style>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', Inter, Roboto, Arial, sans-serif;}#shine{animation:shine 6s cubic-bezier(.45,0,.2,1) 1.8s 3 both}@keyframes shine{0%{transform:translateX(0)}25%,100%{transform:translateX(400px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <rect width="240" height="56" rx="28.0" fill="#0a84ff"/>
-
+<defs>
+  <clipPath id="pill"><rect width="240" height="56" rx="28.0"/></clipPath>
+  <linearGradient id="glint" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity="0.5"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#pill)"><g transform="skewX(-20)"><rect id="shine" x="-110" y="0" width="80" height="56" fill="url(#glint)"/></g></g>
 <text x="120.0" y="35" font-size="20" font-weight="500" fill="#ffffff" text-anchor="middle">E-posta gönderin</text>
 </svg>

@@ -5,7 +5,7 @@
   <clipPath id="pill"><rect width="240" height="56" rx="28.0"/></clipPath>
   <linearGradient id="glint" x1="0" x2="1">
     <stop offset="0" stop-color="#fff" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#fff" stop-opacity=".5"/>
+    <stop offset=".5" stop-color="#fff" stop-opacity="0.5"/>
     <stop offset="1" stop-color="#fff" stop-opacity="0"/>
   </linearGradient>
 </defs>
