@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. Fikirden App Store&#39;a uçtan uca iOS uygulaması geliştiriyorum.">
+  <img src="assets/hero.svg" width="100%" alt="Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. VelonApps&#39;te iOS uygulamaları geliştiriyorum.">
 </p>
 
 <p align="center">

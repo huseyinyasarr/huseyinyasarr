@@ -86,11 +86,11 @@ def hero():
   <g clip-path="url(#nameClip)"><g transform="skewX(-18)"><rect class="sheen" x="-320" y="176" width="240" height="180" fill="url(#band)" opacity=".6"/></g></g>
 </g>
 <g class="sub">
-  {t(600, 410, "Fikirden App Store'a uçtan uca iOS uygulaması geliştiriyorum.", 32, "#a1a1a6", 500, "middle")}
+  {t(600, 410, "VelonApps'te iOS uygulamaları geliştiriyorum.", 32, "#a1a1a6", 500, "middle")}
 </g>"""
     write("hero.svg", svg(W, H, body, css,
                           "Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. "
-                          "Fikirden App Store'a uçtan uca iOS uygulaması geliştiriyorum."))
+                          "VelonApps'te iOS uygulamaları geliştiriyorum."))
 
 
 # ---------------------------------------------------------------- buttons
