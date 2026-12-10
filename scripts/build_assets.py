@@ -86,11 +86,11 @@ def hero():
   <g clip-path="url(#nameClip)"><g transform="skewX(-18)"><rect class="sheen" x="-320" y="176" width="240" height="180" fill="url(#band)" opacity=".6"/></g></g>
 </g>
 <g class="sub">
-  {t(600, 410, "iPhone için uygulamalar geliştiriyorum.", 32, "#a1a1a6", 500, "middle")}
+  {t(600, 410, "Fikirden App Store'a uçtan uca iOS uygulaması geliştiriyorum.", 32, "#a1a1a6", 500, "middle")}
 </g>"""
     write("hero.svg", svg(W, H, body, css,
                           "Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. "
-                          "iPhone için uygulamalar geliştiriyorum."))
+                          "Fikirden App Store'a uçtan uca iOS uygulaması geliştiriyorum."))
 
 
 # ---------------------------------------------------------------- buttons
@@ -172,9 +172,9 @@ def velon_banner():
 {t(80, 182, "VelonApps", 26, c['text'], 600)}
 {t(80, 258, "Küçük fikirler,", 56, c['text'], 700)}
 {t(80, 322, "App Store'da.", 56, c['text'], 700)}
-{t(80, 388, "İki kişilik ekibimizle iPhone için", 22, c['sec'])}
-{t(80, 420, "uygulamalar tasarlıyor ve yayınlıyoruz.", 22, c['sec'])}"""
-        write(f"velon-banner-{mode}.svg", svg(W, H, body, label="VelonApps. Küçük fikirler, App Store'da. İki kişilik ekibimizle iPhone için uygulamalar tasarlıyor ve yayınlıyoruz."))
+{t(80, 388, "Tasarımdan yayına, iPhone ve iPad için", 22, c['sec'])}
+{t(80, 420, "uygulama geliştiren iki kişilik bir ekip.", 22, c['sec'])}"""
+        write(f"velon-banner-{mode}.svg", svg(W, H, body, label="VelonApps. Küçük fikirler, App Store'da. Tasarımdan yayına, iPhone ve iPad için uygulama geliştiren iki kişilik bir ekip."))
 
 
 # ---------------------------------------------------------------- specs
@@ -182,8 +182,8 @@ SPECS = [
     ("Diller", ["Swift, TypeScript, JavaScript, C#", "Python, C, C++, Kotlin"]),
     ("Arayüz", ["SwiftUI, React, Tailwind CSS, Blazor"]),
     ("Arka uç ve veri", ["Firebase, Node.js", ".NET, Entity Framework, MS SQL"]),
-    ("Mimari", ["Onion Architecture, REST API"]),
-    ("Araçlar", ["Xcode, Git, Vite, Docker", "Linux, Arduino"]),
+    ("Mimari ve API", ["Onion Architecture, REST API"]),
+    ("Araçlar ve platformlar", ["Xcode, Git, Vite, Docker", "Linux, Arduino"]),
 ]
 
 

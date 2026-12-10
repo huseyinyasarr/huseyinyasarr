@@ -13,10 +13,10 @@
 <text x="400" y="400" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Firebase, Node.js</text>
 <text x="400" y="436" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">.NET, Entity Framework, MS SQL</text>
 <line x1="4" y1="472" x2="1196" y2="472" stroke="#d2d2d7" stroke-width="1"/>
-<text x="4" y="524" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Mimari</text>
+<text x="4" y="524" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Mimari ve API</text>
 <text x="400" y="524" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Onion Architecture, REST API</text>
 <line x1="4" y1="560" x2="1196" y2="560" stroke="#d2d2d7" stroke-width="1"/>
-<text x="4" y="612" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Araçlar</text>
+<text x="4" y="612" font-size="24" font-weight="600" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Araçlar ve platformlar</text>
 <text x="400" y="612" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Xcode, Git, Vite, Docker</text>
 <text x="400" y="648" font-size="24" font-weight="400" fill="#1d1d1f" text-anchor="start" letter-spacing="-0.24">Linux, Arduino</text>
 <line x1="4" y1="684" x2="1196" y2="684" stroke="#d2d2d7" stroke-width="1"/>

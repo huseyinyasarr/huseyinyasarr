@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. iPhone için uygulamalar geliştiriyorum.">
+  <img src="assets/hero.svg" width="100%" alt="Hüseyin Yaşar. Bilgisayar Mühendisi, iOS Developer. Fikirden App Store&#39;a uçtan uca iOS uygulaması geliştiriyorum.">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 <br>
 
 <p align="center">
-  <a href="https://velonapps.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/velon-banner-dark.svg"><img src="assets/velon-banner-light.svg" width="100%" alt="VelonApps. Küçük fikirler, App Store&#39;da. İki kişilik ekibimizle iPhone için uygulamalar tasarlıyor ve yayınlıyoruz."></picture></a>
+  <a href="https://velonapps.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/velon-banner-dark.svg"><img src="assets/velon-banner-light.svg" width="100%" alt="VelonApps. Küçük fikirler, App Store&#39;da. Tasarımdan yayına, iPhone ve iPad için uygulama geliştiren iki kişilik bir ekip."></picture></a>
 </p>
 
 <p align="center">
@@ -22,4 +22,4 @@
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg"><img src="assets/specs-light.svg" width="100%" alt="Teknik özellikler. Diller: Swift, TypeScript, JavaScript, C#, Python, C, C++, Kotlin. Arayüz: SwiftUI, React, Tailwind CSS, Blazor. Arka uç ve veri: Firebase, Node.js, .NET, Entity Framework, MS SQL. Mimari: Onion Architecture, REST API. Araçlar: Xcode, Git, Vite, Docker, Linux, Arduino."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/specs-dark.svg"><img src="assets/specs-light.svg" width="100%" alt="Teknik özellikler. Diller: Swift, TypeScript, JavaScript, C#, Python, C, C++, Kotlin. Arayüz: SwiftUI, React, Tailwind CSS, Blazor. Arka uç ve veri: Firebase, Node.js, .NET, Entity Framework, MS SQL. Mimari ve API: Onion Architecture, REST API. Araçlar ve platformlar: Xcode, Git, Vite, Docker, Linux, Arduino."></picture>
